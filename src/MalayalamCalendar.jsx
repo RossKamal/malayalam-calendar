@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import {
     englishMonths, weekDays, weekDaysShortMal,
-    nakshatras, toMalayalamNumeral,
+    nakshatras,
 } from "./constants";
 import { getNakshatraForDate, getMalayalamDateInfo, getTithiForDate, getFestivalForDate } from "./utils";
 import StarParticle from "./StarParticle";
@@ -183,7 +183,7 @@ export default function MalayalamCalendar() {
                         മലയാളം കലണ്ടർ
                     </div>
                     <div style={{ color: "rgba(255,255,255,0.35)", fontSize: 12, marginTop: 2 }}>
-                        കൊല്ലവർഷം {toMalayalamNumeral(malInfoFirst.kollaYear)}
+                        കൊല്ലവർഷം {malInfoFirst.kollaYear}
                     </div>
                 </div>
 
@@ -414,7 +414,7 @@ export default function MalayalamCalendar() {
                                         position: "relative",
                                         zIndex: 1,
                                     }}>
-                                        {toMalayalamNumeral(malDate.day)}
+                                        {malDate.day}
                                     </span>
 
                                     {/* Star symbol (tiny, at bottom) */}
@@ -544,7 +544,7 @@ export default function MalayalamCalendar() {
                                             color: "rgba(200,160,255,0.9)",
                                             lineHeight: 1,
                                         }}>
-                                            {toMalayalamNumeral(selMalDate.day)}
+                                            {selMalDate.day}
                                         </div>
                                         <div style={{
                                             fontFamily: "'Noto Serif Malayalam', serif",
