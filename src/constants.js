@@ -1,7 +1,12 @@
-// Malayalam month names
+// Malayalam month names (in order: Chingam to Karkidakam)
 export const malayalamMonths = [
     "ചിങ്ങം", "കന്നി", "തുലാം", "വൃശ്ചികം", "ധനു", "മകരം",
     "കുംഭം", "മീനം", "മേടം", "ഇടവം", "മിഥുനം", "കർക്കടകം"
+];
+
+export const malayalamMonthsEng = [
+    "Chingam", "Kanni", "Thulam", "Vrishchikam", "Dhanu", "Makaram",
+    "Kumbham", "Meenam", "Medam", "Edavam", "Midhunam", "Karkidakam"
 ];
 
 export const englishMonths = [
@@ -10,7 +15,8 @@ export const englishMonths = [
 ];
 
 export const weekDays = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
-export const weekDaysMal = ["ഞാ", "തി", "ചൊ", "ബു", "വ്യ", "വെ", "ശ"];
+export const weekDaysMal = ["ഞായർ", "തിങ്കൾ", "ചൊവ്വ", "ബുധൻ", "വ്യാഴം", "വെള്ളി", "ശനി"];
+export const weekDaysShortMal = ["ഞാ", "തി", "ചൊ", "ബു", "വ്യ", "വെ", "ശ"];
 
 // 27 Malayalam Nakshatras (stars)
 export const nakshatras = [
@@ -43,23 +49,9 @@ export const nakshatras = [
     { name: "രേവതി", eng: "Revathi", symbol: "🐟", color: "#AB47BC" },
 ];
 
-// Malayalam special days / festivals for 2026
-export const specialDays = {
-    "2026-1-14": { name: "Makara Vilakku", mal: "മകരവിളക്ക്" },
-    "2026-1-15": { name: "Pongal", mal: "പൊങ്കൽ" },
-    "2026-3-28": { name: "Vishu", mal: "വിഷു" },
-    "2026-4-14": { name: "Vishu", mal: "വിഷു" },
-    "2026-8-8": { name: "Onam", mal: "ഓണം" },
-    "2026-8-9": { name: "Thiruvonam", mal: "തിരുവോണം" },
-    "2026-9-2": { name: "Navaratri", mal: "നവരാത്രി" },
-    "2026-11-8": { name: "Deepavali", mal: "ദീപാവലി" },
-    "2026-12-25": { name: "Christmas", mal: "ക്രിസ്തുമസ്" },
-};
+// Malayalam number digits
+export const malayalamDigits = ['൦', '൧', '൨', '൩', '൪', '൫', '൬', '൭', '൮', '൯'];
 
-// Malayalam tithi names
-export const tithis = ["പ്രഥമ", "ദ്വിതീയ", "തൃതീയ", "ചതുർഥി", "പഞ്ചമി",
-    "ഷഷ്ഠി", "സപ്തമി", "അഷ്ടമി", "നവമി", "ദശമി",
-    "ഏകാദശി", "ദ്വാദശി", "ത്രയോദശി", "ചതുർദശി", "അമാവാസ്യ",
-    "പ്രഥമ", "ദ്വിതീയ", "തൃതീയ", "ചതുർഥി", "പഞ്ചമി",
-    "ഷഷ്ഠി", "സപ്തമി", "അഷ്ടമി", "നവമി", "ദശമി",
-    "ഏകാദശി", "ദ്വാദശി", "ത്രയോദശി", "ചതുർദശി", "പൗർണ്ണമി"];
+export function toMalayalamNumeral(num) {
+    return String(num).split('').map(d => malayalamDigits[parseInt(d)]).join('');
+}
